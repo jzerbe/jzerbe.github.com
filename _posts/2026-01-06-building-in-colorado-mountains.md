@@ -208,7 +208,7 @@ This came one year after the <a href="https://cires.colorado.edu/news/rapid-asse
 </span>
 Both times, flooding around the cell tower the house used took the internet down with it.
 Nobody was staying there either weekend, so the only casualty was my peace of mind.
-Starlink goes through satellites, not that tower. When the cell network goes down, guests still get Wi-Fi,
+[Starlink](https://starlink.com/?referral=RC-DF-16821392-19562-1&app_source=share) (my referral link) goes through satellites, not that tower. When the cell network goes down, guests still get Wi-Fi,
 and their phones can still call and text over Wi-Fi calling. That matters more than streaming:
 if the tower is out, their phones are out too, and the house Wi-Fi is the only way guests can reach me.
 Starlink is 55 USD a month. Verizon was also 55 USD, or 50 USD with autopay, so the swap costs about 60 USD a year.
