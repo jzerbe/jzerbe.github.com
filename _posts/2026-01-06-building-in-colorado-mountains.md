@@ -13,6 +13,8 @@ The money did not, at least not yet. Construction came to about 617,000 USD all-
 more than half of it site work and water,
 and with a property management company running it, the cash flow came in below what I built it for.
 The first year added its own surprise: rotten-egg well water that has taken about 9,100 USD of fixes so far.
+Then insurance: the house is finally off the Colorado FAIR Plan and insured for what it would cost to rebuild,
+but property plus liability now runs about 4,900 USD a year, three times the 1,632 USD I started with.
 So in fall 2026 I am trying something new: managing the rental myself, with AI and LLMs doing most of the work.
 My hypothesis is that this gets the cash flow close to where I want it.
 
@@ -75,7 +77,8 @@ I picked unincorporated Archuleta County (Aspen Springs 3), just west of Pagosa 
 The catch: high fire risk and very few property insurance options.
 <span class="sidenote-number"></span><span class="sidenote">
 Take a look at <https://co-pub.coloradoforestatlas.org/>!
-I could only find commercial coverage through <https://www.coloradofairplan.com/> with a 1,600 USD/year premium.
+In 2025 I could only find commercial coverage through <https://www.coloradofairplan.com/> with a 1,600 USD/year premium.
+It took until November 2026 to get off it. See the insurance saga below.
 </span>
 
 ### Buy the lot sight-unseen
@@ -193,6 +196,54 @@ Air injection oxidizes the H2S before it reaches the pressure tank, so there is 
 What I would do differently: get an on-site H2S reading before buying anything.
 Nobody ever measured the sulfide level, so every fix was a guess.
 
+### The insurance saga: off the FAIR Plan, about 4,900 USD a year
+The result first: since November 15, 2026 the house is on a surplus lines DP-3 policy from Markel (Evanston Insurance Co).
+It costs 2,909 USD a year, about 1,000 USD more than the FAIR Plan renewal, and it covers a lot more.
+Add the separate liability policy I still need, and insurance is about 4,900 USD a year.
+
+| | Colorado FAIR Plan (2026 renewal) | Markel DP-3 |
+|---|---|---|
+| Premium | 1,925 USD (up 18% from 1,632 USD) | 2,909 USD |
+| House | 169,000 USD, at actual cash value | 320,000 USD, at replacement cost |
+| Pumphouse | 13,000 USD | 75,000 USD |
+| Installed equipment (well, filtration, house systems) | Listed as contents, since the FAIR Plan won't cover utilities | Part of the building limits |
+| Perils | Named perils only | Open peril, including wildfire, wind, and hail |
+| Liability | None | 1M USD, for the LLC only |
+
+The FAIR Plan is the state's insurer of last resort
+<span class="sidenote-number"></span><span class="sidenote">
+Colorado created it with <a href="https://leg.colorado.gov/bills/hb23-1288">HB23-1288</a> in 2023, and commercial property policies only became available in June 2025.
+The state describes it as
+<a href="https://dre.colorado.gov/division-notifications/hoa-center-advisory-the-fair-access-to-insurance-requirements-fair-plan-an">higher premiums and limited coverage</a>
+for properties nobody else will write.
+</span>.
+It kept the lights on, but the cheap premium was the price of thin coverage.
+It valued the house at what it was worth used, not what it would cost to rebuild, and had no liability at all.
+So in April 2026 I bought a liability-only short-term rental policy from [Proper Insurance](https://www.proper.insure/):
+2,012 USD a year for 2M/3M USD limits. Proper won't write property on this house either. I asked again in November.
+
+How it went:
+
+- __October 7:__ The FAIR Plan renewal came in at 1,925 USD.
+My broker, Carrie Wilson at [Wilson Group Insurance](https://www.wilsongroupinsurance.com/) in Durango,
+heard Markel might look at a container home if a professional built it.
+The factory builder, the stamped engineering plans, and the rental listing photos got it submitted.
+- __October 19-20:__ An Aegis difference-in-conditions policy (covers some perils the FAIR Plan doesn't) came in around 600 USD. I passed.
+The first Markel quote landed the same day the FAIR Plan renewed, but it insured the house at the FAIR Plan's 169,000 USD and left out the pumphouse.
+I paid the FAIR Plan renewal so there was no lapse, and sent the Markel quote back.
+- __November 4:__ Requote at 320,000 USD replacement cost for the house and 75,000 USD for the pumphouse, 2,909 USD.
+Fixing the application took a few rounds: it said "no prior coverage" and got the weeks rented wrong.
+- __November 15:__ Markel policy effective. The FAIR Plan cancelled the same day, with about 1,725 USD coming back,
+so the 2026 renewal cost me about 200 USD for 25 days of coverage.
+- __November 25:__ The broker added me as an "additional insured" on the application,
+but the endorsement on the actual policy (DP 04 41) only covers the property side.
+Markel won't extend the premises liability to me personally, only to the LLC.
+So the Proper policy stays. At the April 2027 renewal I'll drop it to 1M/2M USD limits, which quoted about 1,240 USD this year.
+
+What I would do differently: insure at replacement cost from day one, and read the endorsement form numbers on the policy,
+not the checkboxes on the application. Also, the new policy suspends coverage if the house sits empty for more than 60 days,
+so the winter calendar can't have a gap that long.
+
 ### Everything else
 - __Leach field repair, April 2026: 1,480 USD.__ A fitting in the original septic install was the wrong type.
 - __Mini-split, May-June 2026:__ no heat or cooling in any zone. I reached out to half a dozen HVAC companies before one fixed a leaking line set.
@@ -214,7 +265,7 @@ if the tower is out, their phones are out too, and the house Wi-Fi is the only w
 Starlink is 55 USD a month. Verizon was also 55 USD, or 50 USD with autopay, so the swap costs about 60 USD a year.
 Starlink still needs power, so the dish and router sit on a small
 [battery backup](https://www.amazon.com/dp/B01FWAZEIU) to ride through short outages.
-- __Running costs:__ property insurance through the Colorado FAIR Plan at 1,632 USD a year, a 724 USD county vacation rental permit,
+- __Running costs:__ property insurance through Markel at 2,909 USD a year, liability through Proper at 2,012 USD a year, a 724 USD county vacation rental permit,
 Starlink at 55 USD a month, a radon test (2.6 pCi/L, no mitigation needed), and snow removal.
 
 ## Did It Work?
@@ -243,6 +294,8 @@ Here is what it cost, matching my October 2026 cost reconciliation for taxes:
 Furnishings are not in there yet. Add a professional manager taking their cut.
 Then the first year added about 9,100 USD chasing the smell, a few thousand in repairs, and seven weeks blocked off on the calendar.
 The cash flow came in under the number _JZ the business_ needs.
+And that was with insurance at 1,632 USD a year. Real coverage runs about 4,900 USD a year now, maybe 4,150 USD after I cut the liability limits in April.
+That is about 3,300 USD a year more the rental has to earn.
 
 __What I would tell you before you try this:__
 
@@ -252,6 +305,9 @@ __What I would tell you before you try this:__
 - __Concrete crews are the bottleneck.__ I lost the whole 2024 building season trying to find reliable concrete workers.
 - __Chase the paperwork.__ The final state stamp sat for months waiting on paperwork from the house manufacturer.
 - __Test the water for what you are actually fighting.__ Measure H2S on site before picking a treatment.
+- __Budget insurance at the real number.__ The FAIR Plan premium looked cheap because it covered less.
+Replacement cost, open peril, and liability on a wildfire-zone rental cost me about three times as much.
+Proof of a professional builder and stamped plans is what got a surplus lines carrier to quote at all.
 - __Don't rely on one cell tower.__ A remote rental with no internet means guests can't work and can't reach you.
 Get a connection that doesn't go through the same tower as everyone's phones.
 
@@ -304,6 +360,7 @@ The final state of Colorado stamp was held up by missing paperwork from Custom C
 - February 16, 2026: H2S smell back after 5-6 months.
 - March 5, 2026: DAK replaced all filters (carbon, UV, reverse osmosis), 2,214 USD.
 - March 23, 2026: Vacasa assigned the management contract to another company.
+- April 13, 2026: Liability-only short-term rental policy from Proper Insurance, 2,012 USD a year.
 - April 21, 2026: Leach field repaired, 1,480 USD.
 - May-June, 2026: Mini-split stopped heating and cooling. Line set leak repaired in late June.
 - August 2026: Vacation rental permit renewed.
@@ -311,10 +368,16 @@ The final state of Colorado stamp was held up by missing paperwork from Custom C
 - September 4, 2026: H2S smell back in force.
 - September 9, 2026: Maintenance hold on bookings through October 28.
 - September 15-21, 2026: Deck built, about 4,000 USD in labor. EV charger hardware bought, 1,170 USD.
+- October 7, 2026: FAIR Plan renewal offered at 1,925 USD. My broker started shopping it to Markel.
 - October 13, 2026: Gave the property manager notice.
 - October 14-19, 2026: Ordered an engineered cost segregation study.
+- October 20, 2026: Renewed the FAIR Plan to avoid a lapse. First Markel quote came in too low on the house and without the pumphouse.
 - October 21, 2026: DAK installed an air injection sulfur filter with an ozone kit, 5,618 USD.
 Management by the property manager ended the same day, and I moved to AI-led self-management.
 - October 22-25, 2026: Flooding around Pagosa Springs. Verizon 5G Home Internet went down with the local cell tower.
 - October 31-November 1, 2026: More flooding over Halloween weekend. Internet down again. No guests either weekend.
+- November 4, 2026: Revised Markel quote: 320,000 USD replacement cost on the house, 75,000 USD on the pumphouse, 2,909 USD a year.
 - November 11, 2026: Installed Starlink and cancelled Verizon.
+- November 12, 2026: Signed and paid for the Markel policy.
+- November 15, 2026: Markel policy effective. FAIR Plan cancelled the same day, about 1,725 USD refund.
+- November 25, 2026: Markel declined to extend the premises liability to me personally, so the Proper liability policy stays.
