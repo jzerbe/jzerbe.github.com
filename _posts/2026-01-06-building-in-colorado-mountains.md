@@ -171,7 +171,7 @@ After the Certificate of Occupancy in July 2025, I signed with Vacasa to run it 
 It went live on October 10, 2025. In March 2026, Vacasa assigned my contract to another management company.
 
 ## The First Year After the Certificate of Occupancy
-_July 31, 2025 through October 2026._
+_July 31, 2025 through November 2026._
 
 ### The hydrogen sulfide saga: about 9,100 USD so far
 The well water smells like rotten eggs. That is hydrogen sulfide (H2S) gas, and it showed up in spring 2025,
@@ -199,8 +199,23 @@ Nobody ever measured the sulfide level, so every fix was a guess.
 - __Electrical breakers, September 2026:__ breaker problems. The fix is bundled with the EV charger install.
 - __Deck, September 2026: about 4,000 USD in labor.__ An 8x8 dining area and a 4x14 walkway out front, in composite, for shoulder season appeal.
 - __Level 2 EV charger, September-October 2026: 1,170 USD in hardware.__ Install in progress.
+- __Internet, November 2026: Verizon 5G Home Internet out, Starlink in.__
+Southern Colorado flooded the weekend before Halloween and again on Halloween weekend.
+<span class="sidenote-number"></span><span class="sidenote">
+The San Juan River flooded Pagosa Springs on
+<a href="https://www.coloradopolitics.com/2026/11/02/rain-forces-more-evacuations-road-closures-in-southwest-colorado/">October 22-23, then more rain brought more evacuations</a>.
+This came one year after the <a href="https://cires.colorado.edu/news/rapid-assessment-led-cires-researchers-dives-deep-pagosa-springs-third-largest-flood-record">October 2025 flood</a>, the third-largest on record for the town.
+</span>
+Both times, flooding around the cell tower the house used took the internet down with it.
+Nobody was staying there either weekend, so the only casualty was my peace of mind.
+[Starlink](https://starlink.com/?referral=RC-DF-16821392-19562-1&app_source=share) (my referral link) goes through satellites, not that tower. When the cell network goes down, guests still get Wi-Fi,
+and their phones can still call and text over Wi-Fi calling. That matters more than streaming:
+if the tower is out, their phones are out too, and the house Wi-Fi is the only way guests can reach me.
+Starlink is 55 USD a month. Verizon was also 55 USD, or 50 USD with autopay, so the swap costs about 60 USD a year.
+Starlink still needs power, so the dish and router sit on a small
+[battery backup](https://www.amazon.com/dp/B01FWAZEIU) to ride through short outages.
 - __Running costs:__ property insurance through the Colorado FAIR Plan at 1,632 USD a year, a 724 USD county vacation rental permit,
-a radon test (2.6 pCi/L, no mitigation needed), and snow removal.
+Starlink at 55 USD a month, a radon test (2.6 pCi/L, no mitigation needed), and snow removal.
 
 ## Did It Work?
 __The house: yes.__
@@ -237,6 +252,8 @@ __What I would tell you before you try this:__
 - __Concrete crews are the bottleneck.__ I lost the whole 2024 building season trying to find reliable concrete workers.
 - __Chase the paperwork.__ The final state stamp sat for months waiting on paperwork from the house manufacturer.
 - __Test the water for what you are actually fighting.__ Measure H2S on site before picking a treatment.
+- __Don't rely on one cell tower.__ A remote rental with no internet means guests can't work and can't reach you.
+Get a connection that doesn't go through the same tower as everyone's phones.
 
 ## What Is Next: AI-Led Management
 The same bet I made with [Vraid Systems](/2026/03/running-a-business-with-llms/):
@@ -298,3 +315,6 @@ The final state of Colorado stamp was held up by missing paperwork from Custom C
 - October 14-19, 2026: Ordered an engineered cost segregation study.
 - October 21, 2026: DAK installed an air injection sulfur filter with an ozone kit, 5,618 USD.
 Management by the property manager ended the same day, and I moved to AI-led self-management.
+- October 22-25, 2026: Flooding around Pagosa Springs. Verizon 5G Home Internet went down with the local cell tower.
+- October 31-November 1, 2026: More flooding over Halloween weekend. Internet down again. No guests either weekend.
+- November 11, 2026: Installed Starlink and cancelled Verizon.
